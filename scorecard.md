@@ -1,9 +1,9 @@
 # TSM 5-day call: live scorecard
 
-**Latest call** (close of 2026-12-24, TSM $348.11, result due about 2026-12-31):
+**Latest call** (close of 2026-12-28, TSM $348.03, result due about 2027-01-04):
 
-- Logistic regression: **DOWN** (48% chance of UP)
-- Gradient boosting: **DOWN** (48% chance of UP)
+- Logistic regression: **DOWN** (49% chance of UP)
+- Gradient boosting: **DOWN** (46% chance of UP)
 
 ## Accuracy so far
 
@@ -19,6 +19,7 @@ The 95% range shows how much of the accuracy could be luck. Daily calls overlap 
 
 | Close of | Logistic | Boosting | Actual 5-day move |
 |---|---|---|---|
+| 2026-12-28 | DOWN (49%) | DOWN (46%) | pending |
 | 2026-12-24 | DOWN (48%) | DOWN (48%) | pending |
 | 2026-12-23 | DOWN (46%) | UP (61%) | pending |
 | 2026-12-21 | DOWN (45%) | UP (51%) | pending |
@@ -28,6 +29,5 @@ The 95% range shows how much of the accuracy could be luck. Daily calls overlap 
 | 2026-12-11 | DOWN (45%) | UP (65%) | UP (+7.3%) |
 | 2026-12-10 | UP (54%) | UP (80%) | UP (+10.1%) |
 | 2026-12-09 | DOWN (45%) | UP (53%) | DOWN (-2.0%) |
-| 2026-12-08 | DOWN (49%) | UP (66%) | DOWN (-5.7%) |
 
 ![Running accuracy](scorecard.png)
